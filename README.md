@@ -1,6 +1,6 @@
 # Restructuring and Distressed Jobs
 
-**49 open roles at 31 employers** · updated December 22, 2026
+**49 open roles at 31 employers** · updated December 23, 2026
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Robin Judson Partners (4), EisnerAmper (4), Kelley Drye (3), DLA Piper (3), Boutique Recruiting (via Boutique Recruiting) (2), PJT Partners (2), Raymond James (2), Goldman Sachs (2)
 
-**9 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs).
+**8 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs).
 
@@ -26,7 +26,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | Bankruptcy & Restructuring Associate - Connecticut | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | *Members only* | Bankruptcy & Restructuring Associate - New Jersey | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | *Members only* | Bankruptcy & Restructuring Associate - New York | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *Members only* | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Analyst/Associate, Special Situations Credit Fund (NYC) | New York | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Legal/Fundamental Analyst, Special Situations Public Equity/Credit Fund (NY Suburb) |  | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-legal-fundamental-analyst-special-situations-public-equity-credit-fund-7a689b1?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Investment Analyst, Distressed/Special Situations Fund (Stamford, CT Area) | Stamford | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-analyst-distressed-special-situations-fund-stamford-ct-area-5780025?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
