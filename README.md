@@ -1,6 +1,6 @@
 # Restructuring and Distressed Jobs
 
-**50 open roles at 32 employers** · updated December 23, 2026
+**50 open roles at 32 employers** · updated December 24, 2026
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Robin Judson Partners (4), EisnerAmper (4), Kelley Drye (3), DLA Piper (3), Boutique Recruiting (via Boutique Recruiting) (2), PJT Partners (2), Raymond James (2), Goldman Sachs (2)
 
-**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs).
+**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -21,10 +21,10 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | *Members only* | Finance, Real Estate and Restructuring Group Associate (Memphis, TN) | Memphis | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | *Members only* | Bankruptcy & Corporate Restructuring Associate Attorney | New York | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | *Members only* | Bankruptcy & Corporate Restructuring Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *Members only* | Restructuring Associate | New York | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *Members only* | Bankruptcy & Restructuring Associate - Connecticut | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *Members only* | Bankruptcy & Restructuring Associate - New Jersey | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *Members only* | Bankruptcy & Restructuring Associate - New York | See posting | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [O'Melveny and Myers](https://www.bellavego.com/firms/o-melveny-and-myers?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Restructuring Associate | New York | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Bankruptcy & Restructuring Associate - Connecticut | See posting | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-connecticut-249f1f2?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Bankruptcy & Restructuring Associate - New Jersey | See posting | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-new-jersey-707297b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Bankruptcy & Restructuring Associate - New York | See posting | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-new-york-5063027?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Analyst/Associate, Special Situations Credit Fund (NYC) | New York | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Legal/Fundamental Analyst, Special Situations Public Equity/Credit Fund (NY Suburb) |  | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-legal-fundamental-analyst-special-situations-public-equity-credit-fund-7a689b1?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
@@ -71,7 +71,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
