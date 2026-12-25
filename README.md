@@ -2,14 +2,14 @@
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
-**50 open postings from 32 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs)
+**50 open postings from 32 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs)
 
-**3** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) see them now.
+**2** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) see them now.
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | *New* | Bankruptcy & Corporate Restructuring Associate Attorney | New York, Boston | 3+ yrs | $250K-$325K | 2026-12-24 | [Opens Dec 27](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
-| *New* | Finance, Real Estate and Restructuring Group Associate (Memphis, TN) | Memphis, TN | 3+ yrs |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
+| [Butler Snow](https://www.bellavego.com/firms/butler-snow?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Finance, Real Estate and Restructuring Group Associate (Memphis, TN) | Memphis, TN | 3+ yrs |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/butler-snow-finance-real-estate-and-restructuring-group-associate-memphis-tn-be6a12f?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [O'Melveny and Myers](https://www.bellavego.com/firms/o-melveny-and-myers?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Restructuring Associate | New York, NY | 3+ yrs | $270K-$385K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Bankruptcy & Restructuring Associate - Connecticut | See posting | 2+ yrs (est.) | $225K-$325K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-connecticut-249f1f2?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
 | [Kelley Drye](https://www.bellavego.com/firms/kelley-drye?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) | Bankruptcy & Restructuring Associate - New Jersey | See posting | 2+ yrs (est.) |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-new-jersey-707297b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs) |
