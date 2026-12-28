@@ -8,7 +8,7 @@ Restructuring, turnaround, special situations and distressed credit roles at inv
 2. A role is free for everyone once it is three days old.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**53 open postings from 33 employers on our board** (52 different jobs; some are posted once per office) · updated December 27, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.search)
+**53 open postings from 33 employers on our board** (52 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.search)
 
 **Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 31 postings state pay.
 
