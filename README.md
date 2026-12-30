@@ -2,15 +2,25 @@
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
-**How to open a role**
+**51 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+**Newest free jobs**
 
-**52 open postings from 33 employers on our board** (51 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.search)
+- [Finance, Real Estate and Restructuring Group Associate (Memphis, TN)](https://www.bellavego.com/jobs/butler-snow-finance-real-estate-and-restructuring-group-associate-memphis-tn-be6a12f?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Butler Snow · Memphis, TN · posted Dec 22
+- [Restructuring Associate](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · O'Melveny and Myers · New York, NY · posted Dec 21
+- [Bankruptcy & Restructuring Associate - Connecticut](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-connecticut-249f1f2?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Kelley Drye · See posting · posted Dec 21
+- [2028 Summer Analyst - Restructuring & Special Situations](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · PJT Partners · New York, NY · posted Dec 20
+- [Trader, High Yield/Distressed Credit Investment Team](https://www.bellavego.com/jobs/point72-trader-high-yield-distressed-credit-investment-team-b1b9b2b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Point72 · New York, NY · posted Dec 18
+
+**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-new). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs)
+
+**52 open postings from 33 employers on our board** (51 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 30 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/restructuring-distressed-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
