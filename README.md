@@ -2,7 +2,7 @@
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
-**49 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
+**49 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
 
 Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
