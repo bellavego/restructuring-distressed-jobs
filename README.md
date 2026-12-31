@@ -4,6 +4,8 @@ Restructuring, turnaround, special situations and distressed credit roles at inv
 
 **49 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Newest free jobs**
@@ -14,7 +16,7 @@ Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 - [2028 Summer Analyst - Restructuring & Special Situations](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · PJT Partners · New York, NY · posted Dec 20
 - [Trader, High Yield/Distressed Credit Investment Team](https://www.bellavego.com/jobs/point72-trader-high-yield-distressed-credit-investment-team-b1b9b2b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Point72 · New York, NY · posted Dec 18
 
-**Members can open 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
+**A free account opens 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs)
 
@@ -80,12 +82,12 @@ Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 ## New in the last 3 days (2)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Legal Technology & AI Attorney - Business Restructuring and Reorganization | Century City, CA +9 | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=5646a07&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
-| Associate - Restructuring | New York, NY | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=77f7c96&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+| Legal Technology & AI Attorney - Business Restructuring and Reorganization | Century City, CA +9 | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5646a07&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+| Associate - Restructuring | New York, NY | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=77f7c96&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -99,7 +101,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
