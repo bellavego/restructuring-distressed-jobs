@@ -2,21 +2,19 @@
 
 Restructuring, turnaround, special situations and distressed credit roles at investment banks, advisory firms, funds and law firms.
 
-**49 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
+**49 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
 **Newest free jobs**
 
 - [Finance, Real Estate and Restructuring Group Associate (Memphis, TN)](https://www.bellavego.com/jobs/butler-snow-finance-real-estate-and-restructuring-group-associate-memphis-tn-be6a12f?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Butler Snow · Memphis, TN · posted Dec 22
-- [Restructuring Associate](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · O'Melveny and Myers · New York, NY · posted Dec 21
-- [Bankruptcy & Restructuring Associate - Connecticut](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-connecticut-249f1f2?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Kelley Drye · See posting · posted Dec 21
-- [2028 Summer Analyst - Restructuring & Special Situations](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · PJT Partners · New York, NY · posted Dec 20
+- [Restructuring Associate](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · O'Melveny and Myers · New York, NY · $270K-$385K a year · posted Dec 21
+- [Bankruptcy & Restructuring Associate - Connecticut](https://www.bellavego.com/jobs/kelley-drye-bankruptcy-restructuring-associate-connecticut-249f1f2?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Kelley Drye · See posting · $225K-$325K a year · posted Dec 21
+- [2028 Summer Analyst - Restructuring & Special Situations](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · PJT Partners · New York, NY · $120K yearly rate · posted Dec 20
 - [Trader, High Yield/Distressed Credit Investment Team](https://www.bellavego.com/jobs/point72-trader-high-yield-distressed-credit-investment-team-b1b9b2b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Point72 · New York, NY · posted Dec 18
 
-**A free account opens 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
+Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs)
 
@@ -24,7 +22,7 @@ Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 31 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/restructuring-distressed-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/restructuring-distressed-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Open now
 
@@ -120,4 +118,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/restructuring-distressed-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/restructuring-distressed-jobs/issues/new).
