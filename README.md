@@ -18,12 +18,6 @@ Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs)
 
-**52 open postings from 33 employers on our board** (51 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 31 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/restructuring-distressed-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## Open now
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -86,6 +80,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 |---|---|---|---|
 | Legal Technology & AI Attorney - Business Restructuring and Reorganization | Century City, CA +9 | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5646a07&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
 | Associate - Restructuring | New York, NY | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=77f7c96&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+
+## This list in numbers
+
+**52 open postings from 33 employers on our board** (51 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 31 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/restructuring-distressed-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
