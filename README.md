@@ -4,7 +4,7 @@ Restructuring, turnaround, special situations and distressed credit roles at inv
 
 **49 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 5 newest roles here now ([titles](#new-in-the-last-3-days-5)).
 
 **Newest free jobs**
 
@@ -14,7 +14,7 @@ Restructuring, turnaround, special situations and distressed credit roles at inv
 - [2028 Summer Analyst - Restructuring & Special Situations](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · PJT Partners · New York, NY · $120K yearly rate · posted Dec 20
 - [Trader, High Yield/Distressed Credit Investment Team](https://www.bellavego.com/jobs/point72-trader-high-yield-distressed-credit-investment-team-b1b9b2b?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.top-free) · Point72 · New York, NY · posted Dec 18
 
-Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+Jump to: [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Closest lists:** [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs)
 
@@ -72,7 +72,7 @@ Jump to: [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 | [Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.firm) | [Restructuring and Turnaround Services - Manager (Intelligent Manufacturing Solutions - Performance…](https://www.bellavego.com/jobs/riveron-restructuring-and-turnaround-services-manager-intelligent-manufacturin-35b941e?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.role) | Detroit, MI | 7+ yrs |  | Jul 17 | [Apply](https://www.bellavego.com/jobs/riveron-restructuring-and-turnaround-services-manager-intelligent-manufacturin-35b941e?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.apply) |
 | [Sullivan and Cromwell](https://www.bellavego.com/firms/sullivan-and-cromwell?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.firm) | [Lateral Associate - Corporate: Restructuring & Special Situations (New York)](https://www.bellavego.com/jobs/sullivan-and-cromwell-lateral-associate-corporate-restructuring-special-situations-new-york-eb73770?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.role) | New York, NY | 3+ yrs | $245K | Jun 1 | [Apply](https://www.bellavego.com/jobs/sullivan-and-cromwell-lateral-associate-corporate-restructuring-special-situations-new-york-eb73770?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.apply) |
 
-## New in the last 3 days (2)
+## New in the last 3 days (5)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.new-trial) with a Google account, no card.
 
@@ -80,10 +80,13 @@ These are the newest roles on our board. The employer shows here on the date giv
 |---|---|---|---|
 | Legal Technology & AI Attorney - Business Restructuring and Reorganization | Century City, CA +9 | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/restructuring-bankruptcy?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5646a07&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
 | Associate - Restructuring | New York, NY | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=77f7c96&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+| Associate - Financial Restructuring, Chicago | Chicago, IL | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=fe12143&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+| Vice President - Financial Restructuring, Chicago | Chicago, IL | 7+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a847677&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
+| Vice President - Financial Restructuring, Los Angeles | Los Angeles, CA | 7+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f830753&utm_source=github&utm_medium=list&utm_campaign=restructuring-distressed-jobs&utm_content=restructuring-distressed-jobs.locked-trial) |
 
 ## This list in numbers
 
-**52 open postings from 33 employers on our board** (51 different jobs; some are posted once per office).
+**55 open postings from 33 employers on our board** (54 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** EisnerAmper (4), DLA Piper (3), Kelley Drye (3), Goldman Sachs (2), Guggenheim Securities (2), Lazard (2). 32 postings state pay.
 
